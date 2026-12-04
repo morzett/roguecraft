@@ -16,3 +16,4 @@ out/
 .project
 .settings/
 bin/
+packwiz-installer-bootstrap.jar
