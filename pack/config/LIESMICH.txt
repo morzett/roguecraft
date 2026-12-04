@@ -1,0 +1,3 @@
+Configs in diesem Ordner landen beim ersten Start in der Modrinth-Instanz.
+Danach gehören sie Moritz: Der Updater überschreibt sie nicht mehr.
+Configs, die hier nicht liegen, fasst der Updater nie an.

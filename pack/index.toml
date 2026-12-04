@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/LIESMICH.txt"
+hash = "a51ccded25159bb49834b85ecfaa6633bde761709c84310286347a66a2f032ab"
+
+[[files]]
 file = "mods/additional-attributes.pw.toml"
 hash = "3f4bfe2c444c8bca4576fe60292cdaa9b102b397a30e5ddf3ef7c04f76d84d4a"
 metafile = true
