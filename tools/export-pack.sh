@@ -14,10 +14,6 @@ rm -rf "$DIST" && mkdir -p "$DIST"
 cp -r pack/. "$DIST/"
 cp "mod/build/libs/roguecraft-${VERSION}.jar" "$DIST/mods/"
 (cd "$DIST" && packwiz refresh)
-# Configs aus dem Pack werden nur beim ersten Mal installiert ("preserve").
-# Danach gehören sie dir: Der Updater überschreibt sie nicht mehr.
-python3 tools/mark-preserve.py "$DIST/index.toml"
-(cd "$DIST" && packwiz refresh)
 
 # 2) .mrpack = dasselbe Pack + Updater im Instanz-Ordner
 WORK=$(mktemp -d)

@@ -18,9 +18,9 @@ Dieses Repo enthält **alles**: die eigene Core-Mod und die Liste aller Mods des
 Ab dann prüft die Instanz bei jedem Spielstart, ob es eine neue Version gibt, und lädt nur geänderte Mods nach.
 Welten und Einstellungen bleiben erhalten. Neu importieren musst du nur, wenn sich die NeoForge-Version ändert.
 
-**Configs:** Was in `pack/config/` liegt, wird nur beim ersten Start installiert. Danach gehört die Datei dir,
-und der Updater überschreibt sie nie. Configs, die nicht im Pack liegen, fasst der Updater sowieso nicht an.
-Soll eine neue Version aus dem Pack doch übernommen werden, die Datei in der Instanz löschen; beim nächsten Start kommt die neue.
+**Configs:** Der Updater fasst nur Configs an, die in `pack/config/` liegen. Dort landen ausschließlich Configs,
+die Moritz ausdrücklich zur Bearbeitung freigegeben hat. Diese werden bei jedem Update mit der Version aus dem Repo
+überschrieben. Alle anderen Configs (und alle Spieloptionen) verwaltet Moritz selbst; sie bleiben unberührt.
 
 Das Auto-Update braucht ein **öffentliches** Repo, weil der Updater ohne GitHub-Login herunterlädt.
 Pack und `.mrpack` werden bei jeder Änderung auf `main` automatisch neu gebaut.
