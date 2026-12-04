@@ -1,0 +1,3 @@
+Hier liegen nur Configs, die Moritz ausdrücklich zur Bearbeitung freigegeben hat.
+Der Updater überschreibt diese Dateien in der Instanz mit der Version aus dem Repo.
+Alle anderen Configs und Spieloptionen fasst der Updater nie an.
