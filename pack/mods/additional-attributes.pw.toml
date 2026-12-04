@@ -1,0 +1,13 @@
+name = "Additional Attributes"
+filename = "additional_attributes-1.21.1-1.2.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z7dzpcw6/versions/S7sqsXEt/additional_attributes-1.21.1-1.2.3.jar"
+hash-format = "sha512"
+hash = "d2d590eadac655dd46352028e05c272483274eb43ba8b1607a1341a202cbace038a07d14dae26fdc06873168155f233ddb231b192fa312ff216c487c291c3266"
+
+[update]
+[update.modrinth]
+mod-id = "z7dzpcw6"
+version = "S7sqsXEt"
