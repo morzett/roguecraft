@@ -1,0 +1,18 @@
+# Gradle / Build
+.gradle/
+build/
+mod/build/
+mod/run/
+mod/runs/
+mod/src/generated/resources/.cache/
+out/
+*.mrpack
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
