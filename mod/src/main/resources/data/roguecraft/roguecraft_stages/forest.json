@@ -1,0 +1,65 @@
+{
+  "_hinweis": "Stage 1: Wald. Alle Zeiten in Sekunden. Werte hier ändern, Spiel neu laden (oder /reload), fertig.",
+  "name": "Wald",
+  "stage_number": 1,
+  "accent_color": "#9BDB63",
+  "duration_seconds": 600,
+  "countdown_seconds": 5,
+  "border_size": 300,
+
+  "spawning": {
+    "max_enemies": 60,
+    "ring_min": 18,
+    "ring_max": 30,
+    "leash_distance": 48,
+    "spawns_per_second_start": 0.6,
+    "spawns_per_second_end": 2.6,
+    "elite_chance": 0.06,
+    "elite_from_seconds": 60
+  },
+
+  "scaling": {
+    "health_per_minute": 0.10,
+    "health_per_player_level": 0.03,
+    "damage_base": 2.0,
+    "damage_per_minute": 0.06
+  },
+
+  "xp_curve": { "base": 10, "factor": 6, "exponent": 1.35 },
+
+  "enemies": [
+    { "entity": "minecraft:zombie",     "weight": 10, "from": 0,   "xp": 4, "gold": 1 },
+    { "entity": "minecraft:spider",     "weight": 6,  "from": 30,  "xp": 4, "gold": 1 },
+    { "entity": "minecraft:skeleton",   "weight": 5,  "from": 75,  "xp": 5, "gold": 1 },
+    { "entity": "minecraft:creeper",    "weight": 3,  "from": 150, "xp": 5, "gold": 2 },
+    { "entity": "minecraft:witch",      "weight": 2,  "from": 270, "xp": 8, "gold": 3 },
+    { "entity": "minecraft:vindicator", "weight": 3,  "from": 330, "xp": 8, "gold": 3 }
+  ],
+
+  "events": [
+    { "time": 150, "type": "wave", "label": "Welle 1", "entities": ["minecraft:zombie"], "count": 18 },
+    { "time": 240, "type": "miniboss", "label": "Miniboss", "entity": "minecraft:ravager", "name": "Der Waldbrecher", "health": 260, "xp": 60, "gold": 40 },
+    { "time": 360, "type": "wave", "label": "Welle 2", "entities": ["minecraft:zombie", "minecraft:skeleton", "minecraft:spider"], "count": 24 },
+    { "time": 540, "type": "wave", "label": "Welle 3", "entities": ["minecraft:zombie", "minecraft:skeleton", "minecraft:vindicator", "minecraft:creeper"], "count": 32 }
+  ],
+
+  "boss": {
+    "entity": "mowziesmobs:ferrous_wroughtnaut",
+    "health_multiplier": 2.0,
+    "fallback_entity": "minecraft:evoker",
+    "fallback_name": "Der Seelenrufer",
+    "fallback_health": 320,
+    "time_limit_seconds": 180,
+    "spawn_rate_multiplier": 0.35,
+    "overtime_spawn_rate_per_minute": 0.6,
+    "overtime_damage_per_minute": 0.4
+  },
+
+  "chests": {
+    "initial": 10,
+    "max": 14,
+    "respawn_seconds": 90,
+    "base_price": 15,
+    "price_step": 10
+  }
+}
