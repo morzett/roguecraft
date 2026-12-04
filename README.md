@@ -9,9 +9,17 @@ Dieses Repo enthält **alles**: die eigene Core-Mod und die Liste aller Mods des
 
 1. Auf GitHub unter **Releases → „Neueste Version (main)“** die Datei `RogueCraft-x.y.z.mrpack` herunterladen.
 2. In der Modrinth App: **+ (Instanz hinzufügen) → Aus Datei importieren** → die `.mrpack` auswählen.
-3. Bei einer neuen Version einfach die neue `.mrpack` importieren (oder die alte Instanz ersetzen).
+3. **Einmalig das Auto-Update einschalten:** Instanz öffnen → **Einstellungen (Zahnrad) → Launch hooks → Pre-launch** und diese Zeile eintragen:
 
-Die Datei wird bei jeder Änderung auf `main` automatisch neu gebaut.
+   ```
+   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/morzett/roguecraft/pack-dist/pack.toml
+   ```
+
+Ab dann prüft die Instanz bei jedem Spielstart, ob es eine neue Version gibt, und lädt nur geänderte Mods nach.
+Welten und Einstellungen bleiben erhalten. Neu importieren musst du nur, wenn sich die NeoForge-Version ändert.
+
+Das Auto-Update braucht ein **öffentliches** Repo, weil der Updater ohne GitHub-Login herunterlädt.
+Pack und `.mrpack` werden bei jeder Änderung auf `main` automatisch neu gebaut.
 
 ## Aufbau
 
